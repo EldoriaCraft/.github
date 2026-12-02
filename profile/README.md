@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### Ein modernes CityBuild-Netzwerk der nächsten Generation
+### Ein modernes Mittelalter-CityBuild-Netzwerk der nächsten Generation
 
 Entwickelt und betrieben von **Dohmeyer-Systems**
 
@@ -14,79 +14,83 @@ Entwickelt und betrieben von **Dohmeyer-Systems**
 
 ## 🚀 Über EldoriaCraft
 
-**EldoriaCraft** ist ein modernes **Minecraft CityBuild-Netzwerk**, das von **Dohmeyer-Systems** entwickelt, verwaltet und kontinuierlich weiterentwickelt wird.
+**EldoriaCraft** ist ein modernes **Minecraft CityBuild-Netzwerk** im Mittelalter-Stil, das von **Dohmeyer-Systems**
+entwickelt, verwaltet und kontinuierlich weiterentwickelt wird.
 
-Unser Ziel ist es, eine langfristige und hochwertige Spielerfahrung zu schaffen, die moderne Technologien, eine starke Community und innovative Systeme miteinander verbindet.
+Unser Ziel ist eine langfristige und hochwertige Spielerfahrung, die moderne Technologien, eine starke Community und
+eigene Systeme miteinander verbindet.
 
-Aktuell befindet sich das Projekt in der aktiven Planungs- und Entwicklungsphase, während im Hintergrund bereits an zahlreichen Kernsystemen gearbeitet wird.
+Das Fundament des Servers – das eigene Plugin **EldoriaCraft Core** – steht bereits; weitere Systeme rund um
+Web, Portal und Handel befinden sich in Planung und Entwicklung.
+
+---
+
+## 🏰 EldoriaCraft Core
+
+Unser eigenes, modulares Server-Plugin für **Paper 26.2** – komplett selbst entwickelt, im eigenen Pixel-Design und
+ohne Fremd-Plugins wie EssentialsX, CMI oder Multiverse.
+
+| | Funktionen |
+|---|---|
+| 🏙️ **Städte** | Eigene Welt je Stadt mit automatisch vorbereitetem Bauplatz, Stadtränge, Stadtkasse, Ausbaustufen |
+| 🏡 **Grundstücke** | Kaufen, mieten, weiterverkaufen, Freunde eintragen – geschützt vor Explosionen, Feuer & Co. |
+| 💰 **Wirtschaft** | Eigene Währung (Taler), Überweisungen, Bestenliste |
+| ⚒️ **Berufe** | 9 Berufe mit Leveln, Lohn-Bonus, Meilensteinen und Bestenliste |
+| 🧭 **Reisen** | Spawn, Warps, Homes, Teleport-Anfragen per Klick |
+| 🛡️ **Moderation** | Bann, Mute, Verwarnungen mit Verlauf – inklusive Bann-Animation |
+| 👑 **Ränge** | Ritter, Baron, Herzog und Team-Ränge mit eigenen Wappen |
+| 🎨 **Design** | Spielermenü, Tab-Liste, Scoreboard, HUD und Serverliste im EldoriaCraft-Stil |
 
 ---
 
 ## 🏗️ Entwicklungsschwerpunkte
 
-Wir arbeiten derzeit an:
-
-* 🏢 Modernem CityBuild-Konzept
-* 🌐 Eigenem User-Portal
-* 📋 BVSM (Bewerbungs- & Verwaltungsstruktur-Modul)
-* 🛒 Ingame-Handelsmarktplatz
-* 👥 Team-Management-Systemen
-* 🎨 Neuem Branding & Design
-* 🔧 Individuellen Minecraft-Systemen und Plugins
-* 🔗 Discord- und Web-Integrationen
-* 🚀 Skalierbarer Infrastruktur
+| Bereich | Status |
+|---|---|
+| 🏢 CityBuild-Konzept & Kernsysteme | ✅ umgesetzt (EldoriaCraft Core) |
+| 🎨 Branding & Design | ✅ umgesetzt |
+| 🔧 Eigene Minecraft-Systeme & Plugins | 🔄 laufend |
+| 👥 Team-Management-Systeme | 🔄 laufend (Ränge & Moderation fertig) |
+| 🛒 Ingame-Handelsmarktplatz | 📋 geplant |
+| 🌐 Eigenes User-Portal | 📋 geplant |
+| 📋 BVSM (Bewerbungs- & Verwaltungsstruktur-Modul) | 📋 geplant |
+| 🔗 Discord- & Web-Integrationen | 📋 geplant |
+| 🚀 Skalierbare Infrastruktur | 🔄 laufend |
 
 ---
 
 ## 💡 Unsere Vision
 
-EldoriaCraft soll mehr sein als ein gewöhnlicher Minecraft-Server.
+EldoriaCraft soll mehr sein als ein gewöhnlicher Minecraft-Server. Wir entwickeln ein vollständiges Ökosystem:
 
-Wir entwickeln ein vollständiges Ökosystem, bestehend aus:
+### 🎮 Minecraft-Netzwerk
 
-### 🎮 Minecraft Netzwerk
+Ein Mittelalter-CityBuild-Erlebnis mit Fokus auf Stabilität, Community und Langzeitmotivation – vom Bürger bis zum
+Herzog, von der ersten Hütte bis zur eigenen Stadt.
 
-Ein modernes CityBuild-Erlebnis mit Fokus auf Stabilität, Community und Langzeitmotivation.
+### 🌐 User-Portal
 
-### 🌐 User Portal
-
-Zentrale Plattform für:
-
-* Kontoverwaltung
-* Bewerbungen
-* Statistiken
-* Marktplatzfunktionen
-* Community-Features
+Zentrale Plattform für Kontoverwaltung, Bewerbungen, Statistiken, Marktplatzfunktionen und Community-Features.
 
 ### 📋 BVSM
 
-Das Bewerbungs- & Verwaltungsstruktur-Modul ermöglicht einen vollständig digitalen Bewerbungsprozess mit transparenten Abläufen für Bewerber und Teammitglieder.
+Das Bewerbungs- & Verwaltungsstruktur-Modul ermöglicht einen vollständig digitalen Bewerbungsprozess mit
+transparenten Abläufen für Bewerber und Teammitglieder.
 
 ### 🛒 Handelsmarktplatz
 
-Ein webbasiertes Handelssystem für:
+Ein webbasiertes Handelssystem für Grundstücke, Items, Dienstleistungen und Community-Angebote.
 
-* Grundstücke
-* Items
-* Dienstleistungen
-* Community-Angebote
+### 🔗 Community-Integration
 
-### 🔗 Community Integration
-
-Nahtlose Verknüpfung zwischen:
-
-* Minecraft
-* Discord
-* User Portal
-* Verwaltungswerkzeugen
+Nahtlose Verknüpfung zwischen Minecraft, Discord, User-Portal und Verwaltungswerkzeugen.
 
 ---
 
 ## 🏢 Über Dohmeyer-Systems
 
-**Dohmeyer-Systems** ist verantwortlich für die Planung, Entwicklung, Infrastruktur und den langfristigen Betrieb von EldoriaCraft.
-
-Von der technischen Architektur über die Entwicklung individueller Systeme bis hin zur Community-Verwaltung entsteht das gesamte Projekt unter der Leitung von Dohmeyer-Systems.
+**Dohmeyer-Systems** ist verantwortlich für Planung, Entwicklung, Infrastruktur und den langfristigen Betrieb von
+EldoriaCraft – von der technischen Architektur über eigene Systeme bis zur Community-Verwaltung.
 
 Unser Fokus liegt auf:
 
@@ -98,25 +102,20 @@ Unser Fokus liegt auf:
 
 ---
 
-## 📂 GitHub
+## 📂 Repositories
 
-Auf diesem GitHub-Profil findest du zukünftig:
+| Projekt | Beschreibung |
+|---|---|
+| [**EldoriaCraft Core**](LINK-ZUM-REPO) | Modulares Server-Plugin: Städte, Grundstücke, Wirtschaft, Berufe, Moderation, Ränge, Design |
 
-* Eigene Minecraft Plugins
-* Web-Anwendungen
-* APIs
-* Interne Verwaltungswerkzeuge
-* Dokumentationen
-* Entwicklungsressourcen
-* Open-Source-Projekte (sofern veröffentlicht)
+Künftig findest du hier außerdem Web-Anwendungen, APIs, Verwaltungswerkzeuge und Dokumentationen.
 
 ---
 
 ## 👥 Mitwirken
 
 Wir werden künftig motivierten Community-Mitgliedern die Möglichkeit bieten, Teil des Teams zu werden.
-
-Der gesamte Bewerbungsprozess wird über unser geplantes User-Portal abgewickelt und umfasst:
+Der Bewerbungsprozess läuft über unser geplantes User-Portal:
 
 1. Position auswählen
 2. Bewerbung einreichen
@@ -131,10 +130,11 @@ Weitere Informationen folgen mit den kommenden Entwicklungsupdates.
 
 ## 📢 Community
 
-Trete unserer Community bei und begleite die Entwicklung von EldoriaCraft:
+Tritt unserer Community bei und begleite die Entwicklung von EldoriaCraft:
 
-🌐 **Domain:** EldoriaCraft.de
-💬 **Discord:** https://discord.eldoriacraft.de
+🌐 **Website:** [EldoriaCraft.de](https://eldoriacraft.de)
+🎮 **Server:** `play.eldoriacraft.de`
+💬 **Discord:** [discord.eldoriacraft.de](https://discord.eldoriacraft.de)
 
 ---
 
